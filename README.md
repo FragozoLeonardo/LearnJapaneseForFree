@@ -42,6 +42,7 @@
 2. [Matcha](https://matcha-jp.com/) / [Easy Version](https://matcha-jp.com/easy)  - Tourism in Japan related magazine.
 3. [Natively](https://learnnatively.com/)  - User votation based JLPT aproximation of native content.
 4. [Web-Japan](https://web-japan.org/) - Reading and watching material about Japanese culture and life, in various languages (Gov sponsored, so, take with a grain of salt).
+5. [JLPT Read](https://jlptread.com/articles) - Graded Japanese stories organized by JLPT level (N5–N1) with furigana toggle, audio narration, click-to-lookup dictionary, plus free no-login [kanji stroke-order charts](https://jlptread.com/kanji) and [furigana converter](https://jlptread.com/words/furigana).
 
 ## Listening
 
